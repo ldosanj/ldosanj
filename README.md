@@ -1,4 +1,8 @@
-## Hi there 👋
+### Hello world 👋
+My research focuses on microbial diversity and the microscale organization of microbial communities. My studies seek to understand microbial and host-microbial interactions from a microscale perspective, based on knowledge of microbial ecology. Collaborations are welcome for those seeking to unravel microenvironments for the benefit of life on planet Earth.
+
+</p>
+<img src="https://komarev.com/ghpvc/?username=ldosanjo&color=blue" alt="watching_count" />
 
 <!--
 **ldosanj/ldosanj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
